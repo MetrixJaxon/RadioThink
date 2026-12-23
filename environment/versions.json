@@ -1,0 +1,30 @@
+{
+  "python": "3.11.7 (main, Dec 15 2023, 18:12:31) [GCC 11.2.0]",
+  "platform": "Linux x86_64",
+  "verified_device": "Tesla V100-PCIE-32GB",
+  "packages": {
+    "torch": "2.6.0+cu118",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "transformers": "4.55.3",
+    "einops": "0.8.1",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "0.34.4",
+    "tokenizers": "0.21.4",
+    "accelerate": "1.16.0",
+    "pyyaml": "6.0.4",
+    "tqdm": "4.70.1",
+    "filelock": "4.3.2",
+    "regex": "2026.11.25",
+    "requests": "2.31.0",
+    "jinja2": "3.1.6",
+    "packaging": "26.4",
+    "fsspec": "2026.9.0",
+    "sympy": "1.13.1",
+    "psutil": "7.2.2"
+  },
+  "score_verification": {
+    "python": "3.12.10",
+    "numpy": "2.2.6"
+  }
+}

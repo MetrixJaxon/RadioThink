@@ -1,0 +1,16 @@
+{
+  "name": "F · paired one-call training",
+  "declared": "2026-12-17T09:34Z",
+  "status": "Secondary mechanistic training comparison. Motivated by preliminary development results for T4/4231 and T3/4407. No v4.1 test scores inspected; do not replace D, E or H with the best of multiple policies.",
+  "reason": "Both early E runs drifted far below the SFT training price, yet at dev-calibrated thresholds changed performance very little. Ask whether learning to spend a shared one-call budget helps ranking.",
+  "training": "Independent copy of the same D parent and cached observation table. Random pairs of training examples, exactly one paid observation within each pair. For T3 both examples share availability of TIME (25% chance), otherwise single-window. Sample from a categorical over 2*k allocations. The unobserved row gets STOP. Each allocation pays the same price, so it cancels in the centered reward. Group of 12, std floor 0.025, clip 0.2, exact allocation KL beta 0.052, same temperature, parameter groups, learning rates, epoch counts and updates as E. Odd training set: repeat first permuted id once at the end. Model sees one record at inference; it does not concatenate or attend to the other pair member.",
+  "models": [
+    "t3_pair4103",
+    "t3_pair4407",
+    "t4_pair4231",
+    "t4_pair4537"
+  ],
+  "selection": "Same dev criterion and thresholds as E. No hyperparameter sweep. Preserve losses and negative effects.",
+  "analysis": "Separately report F vs E and F vs D, prioritizing exact 50% on new simulated receivers, with dev thresholds and historical B210 as secondary checks. No selection between E and F. Same number of calls may differ in compute.",
+  "planHash": "419c7ba17a0d7eb66b34ef1486e2d24fbd0402970d95f3f09e29c7b21847bd42"
+}

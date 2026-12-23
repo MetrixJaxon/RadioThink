@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Downloaded model checkpoints & validation data
+*.pt
+*.bin
+*.safetensors
+model/weights/
+validation_data/
+outputs/
+*_out.npz

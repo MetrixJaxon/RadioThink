@@ -1,0 +1,29 @@
+{
+  "status": "Design and dev-stage decisions recorded before frozen test evaluation. Both legacy panels have been viewed in previous versions.",
+  "primary": {
+    "3": 4103,
+    "4": 4231
+  },
+  "replicate": {
+    "3": 4407,
+    "4": 4537
+  },
+  "seeds": "Separate independent fit pairs. Primary seed fixed in advance. No selecting the best seed after test. No seed ensembling.",
+  "comparisons": [
+    "E vs D, observation policy",
+    "D vs D0, LoRA vs trainable interface with same Qwen weights frozen",
+    "D vs smallrf and small and ExtraTrees with the same physical evidence",
+    "D/E vs archived v4 and v3 deployed operating points"
+  ],
+  "RL": "GRPO on STOP vs paid tools, fixed SFT branch returns. LoRA in the last Qwen FFN, separate decision copy, action head. 12 samples with replacement, two updates per draw. Hold output heads and signal path fixed. Head-only control. Select epochs only on development sets.",
+  "primary_operating_point": "Continuous dev threshold. A second reporting panel allocates exactly floor(N/2) observations by priority per entire evaluation split. Same-call random is an exact expectation. Extra actions cost 3072 new samples for TIME, no samples for CYCLE/CALIBRATE. A matched number of calls need not imply equal floating point operations.",
+  "selection": "Mean normalized absolute error equally across the 3 dev domains for T3. Whole-window recovery on T4 dev. No hardware test label selection.",
+  "inference_adjustment": "Post-SFT calibration view pins real, imaginary and magnitude of the removed DC mean to zero both for GRPO rollouts and deployed inference. SFT used v4 cached floating point residuals in this paid view. See tests/centered.json. No action logit uses the paid features.",
+  "intervals": "Paired bootstrap cluster resampling by source group or simulated receiver. B210 resampled by reconstructed frame only, conditional on one receiver. No independent hardware claim. Intervals are marginal, not multiplicity adjusted.",
+  "new_seed_groups": {
+    "T3": 128,
+    "T4": 64,
+    "within_group": 64
+  },
+  "score_scope": "Two preplanned primary contrasts per task (D vs D0 and E vs D). Also report gains over simple controls, no-look, always-look, random, and per-field outcomes even if worse. Differences in device/model kernels, step timings and half precision are logged."
+}

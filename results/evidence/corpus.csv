@@ -1,0 +1,8 @@
+﻿dataset_id,clean_single_signals,total_clean_samples,equiv_1024_windows,pct_len_ge_4096,pct_len_ge_16384,osr_or_sps_median,inband_snr_median_db,sample_rate_known
+dronerfa,138844,4165010029,3999311,61.18,38.02,5.29,20.9,True
+dronerfb,52211,2005887657,1939606,73.39,35.09,4.43,19.91,True
+nist,84532,4819999979,4664096,81.4,63.67,1.68,26.37,True
+lora_indoor,47026,18793422350,18339136,100.0,100.0,7.88,57.89,True
+cspb2018r2,100408,3290169344,3213056,100.0,100.0,10.67,9.44,False
+radioml,334560,342589440,334560,0.0,0.0,18.96,35.0,False
+powder_pcp,606,9081062,8625,60.4,11.72,6.78,14.0,True

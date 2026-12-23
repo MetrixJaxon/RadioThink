@@ -1,0 +1,29 @@
+{
+  "name": "RadioThink v4.1",
+  "parent": "radiothink_v4_20261217T0458Z",
+  "primary": "T3 single window, no metadata, candidate tools are physical only. Compare four-field masked MAD-scaled MAE (fixed v4 train units) and normalized symbol-rate MAE. Lower is better. Report all fields, 5% hits, paid calls, always/never and matched random.",
+  "secondary": [
+    "T3 stream when four contiguous windows exist",
+    "T4 deterministic subband recovery with task-specific adapters. Primary rho1024, also rho64 and carrier/bandwidth errors."
+  ],
+  "comparators": [
+    "A v3 neutral",
+    "B v4 physics spectral",
+    "C v4 fusion spectral",
+    "D0 same Qwen interface, train projector and heads only, v3 LoRA fixed",
+    "D v3 LoRA continued, evidence projector and heads trained",
+    "E clipped group-relative optimization from D when training is stable",
+    "simple controller without Qwen"
+  ],
+  "training": "T3 source_train, sim_train, stress_train. Cross-fitted physical proposals. T4 only stage/t4/train. No identifiers, pilot schedules, pre-normalization RMS or sampling rate as features. Constant conditioning. No synthetic streams for single-window records.",
+  "selection": "Development only. Preselect validation checkpoints by single-window normalized error equally averaged across source_dev, sim_dev, stress_dev. Calibrate extra call threshold at 50% on dev. Also report same-call-count policy comparisons. Use T4 dev only for T4. Retain null and negative controls.",
+  "evaluation": "Freeze before scoring. Historical B210 and v4 archives have informed previous design and are not blind. No hardware generalization claims based on this receiver. New simulated T3 replication after freeze grouped by 128 virtual receivers with independent seed 741961813, 64 records each. New simulated T4 replication seed 564198154, 64 virtual receivers. Use paired cluster intervals on held-out simulated data.",
+  "weights": "Do not overwrite v3 or v4. v3 backbone, RadioMind and RadioBridge frozen. LoRA rank 32 alpha 64 warm start from v3 for D. No end-to-end updates to original Qwen matrices.",
+  "actions": [
+    "STOP",
+    "CYCLE",
+    "CALIBRATE",
+    "TIME (only when available)"
+  ],
+  "preregistered_at": "2026-12-17T07:52Z"
+}

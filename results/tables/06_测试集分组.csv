@@ -1,0 +1,16 @@
+﻿任务,测试集,主指标,样本数,分组数,单窗或四窗,独立面板
+T3,archive,综合误差↓,2400,1251,单窗,archive
+T3,archive_stream,综合误差↓,2400,1251,四窗,archive
+T3,b210,综合误差↓,360,25,单窗,b210
+T3,new3,综合误差↓,8192,128,单窗,new3
+T3,new3_stream,综合误差↓,8192,128,四窗,new3
+T3,sim_hold,综合误差↓,12288,96,单窗,sim_hold
+T3,sim_hold_stream,综合误差↓,12288,96,四窗,sim_hold
+T3,source_hold,综合误差↓,1584,198,单窗,source_hold
+T3,source_hold_stream,综合误差↓,1584,198,四窗,source_hold
+T3,stress_hold,综合误差↓,9216,72,单窗,stress_hold
+T3,stress_hold_stream,综合误差↓,9216,72,四窗,stress_hold
+T4,archive,整窗相关↑,1200,1200,单窗,archive
+T4,b210,整窗相关↑,360,24,单窗,b210
+T4,hold,整窗相关↑,2048,32,单窗,hold
+T4,new4,整窗相关↑,4096,64,单窗,new4

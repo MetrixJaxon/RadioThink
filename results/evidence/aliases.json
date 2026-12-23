@@ -1,0 +1,8 @@
+{
+  "RadioThink": "RadioThink",
+  "gpt_63_astra": "ChatGPT",
+  "claude_sonnet_55": "Claude",
+  "gemini_4_flash": "Gemini",
+  "deepseek_v4_pro": "DeepSeek",
+  "qwen4_max": "Qwen"
+}

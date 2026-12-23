@@ -1,0 +1,138 @@
+{
+  "record_type": "post_run_sanitized_server_filesystem_inventory",
+  "note": "Filesystem byte sizes, UTC modification timestamps, and SHA-256 digests recorded from the GPU evaluation directory after the 2026-12-23 run (host paths omitted). This is an archival inventory of the run directory rather than a runtime-emitted receipt.",
+  "inputs_and_summaries": {
+    "virtual_sdr_t3_iq1.npy": {
+      "bytes": 33554560,
+      "mtime_utc": "2026-12-23T01:23:52.332075+00:00",
+      "sha256": "fefa821cbf17fb2ebc3306abab521a6172abda163b2411adfa7817cde7a9ac03"
+    },
+    "virtual_sdr_t3_targets.npz": {
+      "bytes": 67799,
+      "mtime_utc": "2026-12-23T01:23:52.663373+00:00",
+      "sha256": "e794f51d4cb0ac0c0ca339cd45f7d8a71d60b7ba0fa0c0d4e960001494da19ad"
+    },
+    "archival_sc_t4_iq.npy": {
+      "bytes": 9830528,
+      "mtime_utc": "2026-12-23T02:17:24.415643+00:00",
+      "sha256": "9296a260797106d3969243dd1ab6f13e2be92f0b5ad1fbd964846fa9500030e6"
+    },
+    "archival_sc_t4_targets.npz": {
+      "bytes": 9060166,
+      "mtime_utc": "2026-12-23T02:17:25.111409+00:00",
+      "sha256": "dfdae04afa47b5bd2001314b22f1e7212faf127e6a63572e451c6a964b02a8d4"
+    },
+    "archival_sc_t4_llm150.npz": {
+      "bytes": 2268605,
+      "mtime_utc": "2026-12-23T02:17:27.478546+00:00",
+      "sha256": "bbbfc6fa257e1d29917f81325f190d78623ac6153bf66bebfb7fac05bb360446"
+    },
+    "virtual_sdr_t4_iq.npy": {
+      "bytes": 33554560,
+      "mtime_utc": "2026-12-23T02:17:25.255773+00:00",
+      "sha256": "af64f1b593bc27eb285c70be4a77958f7ed97ad33a20b494d34163e49cc5318e"
+    },
+    "virtual_sdr_t4_targets.npz": {
+      "bytes": 30896785,
+      "mtime_utc": "2026-12-23T02:17:27.269935+00:00",
+      "sha256": "9312dfc2a84e51cff8d2d68490a063136ab67416bc3065e988e2f76719ff6325"
+    },
+    "calibrated_master_results.json": {
+      "bytes": 23975,
+      "mtime_utc": "2026-12-23T02:32:28.294986+00:00",
+      "sha256": "f0547f718716e7101f597c3dddeed96e20785d552e1b116360744c3ce7e10489"
+    }
+  },
+  "predictions": {
+    "t3_vsdr_grpo4103.npz": {
+      "bytes": 170286,
+      "mtime_utc": "2026-12-23T01:31:46.707778+00:00",
+      "sha256": "2d8a0a82e751a1781c69fcc801afbb304f08279c2ed55c12e621ad6ef0ad31f1"
+    },
+    "t3_vsdr_grpo4407.npz": {
+      "bytes": 169862,
+      "mtime_utc": "2026-12-23T01:31:45.857847+00:00",
+      "sha256": "bfe3a25974d800a17393cff4e686844ceeea802784ed2c4d4b5924d640628f76"
+    },
+    "t3_vsdr_lora4103.npz": {
+      "bytes": 169263,
+      "mtime_utc": "2026-12-23T01:29:30.604584+00:00",
+      "sha256": "8f70521d6b252821c20886796b2d79953d923e9cfa34639dc1b5f5d44fa1e29b"
+    },
+    "t3_vsdr_lora4407.npz": {
+      "bytes": 169260,
+      "mtime_utc": "2026-12-23T01:29:30.602348+00:00",
+      "sha256": "d739744bece99ff16122b472fa82cae6c6f7adb533cccf24bb091690a786061c"
+    },
+    "t3_vsdr_small.npz": {
+      "bytes": 169052,
+      "mtime_utc": "2026-12-23T01:31:57.229487+00:00",
+      "sha256": "8142fab58dd01e770fe9cbbdae43662ac9122a4f1ceac241f2c4979838bf1696"
+    },
+    "t3_vsdr_smallrf.npz": {
+      "bytes": 169138,
+      "mtime_utc": "2026-12-23T01:32:23.496778+00:00",
+      "sha256": "e0f5f60ba3db98b242b5d4bfb50589076144622a46088c56bc2350d6eadb5e10"
+    },
+    "t4_archsc_grpo4231.npz": {
+      "bytes": 24792,
+      "mtime_utc": "2026-12-23T02:20:01.965537+00:00",
+      "sha256": "12c5f3cbe44361416bd2d4ccd8c37b111f5921075a3b3b47c61f7cf61d93db2e"
+    },
+    "t4_archsc_grpo4537.npz": {
+      "bytes": 24777,
+      "mtime_utc": "2026-12-23T02:20:02.950057+00:00",
+      "sha256": "f0aaa219e6ae8d7f46264df50397adbbd37c9e6312faf8f3a44b98bb467fa063"
+    },
+    "t4_archsc_lora4231.npz": {
+      "bytes": 24869,
+      "mtime_utc": "2026-12-23T02:18:48.643846+00:00",
+      "sha256": "4bc2c9245b2ffeacbea15f46b25aac6610ebd0efcf7eb5273e28e8c722031a63"
+    },
+    "t4_archsc_lora4537.npz": {
+      "bytes": 24876,
+      "mtime_utc": "2026-12-23T02:18:49.589986+00:00",
+      "sha256": "f659dd9d9b7e04900ec30df8f2eb5a459a8f4749fde9c97beb9155a0b861647d"
+    },
+    "t4_archsc_small.npz": {
+      "bytes": 24896,
+      "mtime_utc": "2026-12-23T02:17:41.236929+00:00",
+      "sha256": "0d1aadd44e6ada922e64e9df497a1b9fd694e5ac4a32dcc93470fdc03b66e7d3"
+    },
+    "t4_archsc_smallrf.npz": {
+      "bytes": 24879,
+      "mtime_utc": "2026-12-23T02:18:06.530695+00:00",
+      "sha256": "d88e3d950c0c104c76aaacad23558a0020a71bd2d3f4c79ee1d4f9107d828f21"
+    },
+    "t4_vsdr_grpo4231.npz": {
+      "bytes": 79599,
+      "mtime_utc": "2026-12-23T02:23:24.178312+00:00",
+      "sha256": "d0200af90a77a6774f555fe4612246c7c6f3720b367e19896a9b5544f2688224"
+    },
+    "t4_vsdr_grpo4537.npz": {
+      "bytes": 79344,
+      "mtime_utc": "2026-12-23T02:21:37.790530+00:00",
+      "sha256": "f78ebf5d22a307c100bd981be2729ed84e980e2fe895153dd97f9f592801f846"
+    },
+    "t4_vsdr_lora4231.npz": {
+      "bytes": 79647,
+      "mtime_utc": "2026-12-23T02:23:19.592816+00:00",
+      "sha256": "bb1c9609af7297fcba7d4abb588bf38ec616379651bb92f6269d7ebd060dbe0a"
+    },
+    "t4_vsdr_lora4537.npz": {
+      "bytes": 79531,
+      "mtime_utc": "2026-12-23T02:22:17.208872+00:00",
+      "sha256": "66882a25ea609da299a4c41534a7835c419d23fcf553966f51d55bb2e437c1e4"
+    },
+    "t4_vsdr_small.npz": {
+      "bytes": 79676,
+      "mtime_utc": "2026-12-23T02:18:05.139985+00:00",
+      "sha256": "fe041289877397ae241d549417086425e9f48b2a018154b3b11551b965dee2b8"
+    },
+    "t4_vsdr_smallrf.npz": {
+      "bytes": 79425,
+      "mtime_utc": "2026-12-23T02:19:04.641331+00:00",
+      "sha256": "6ea39d2ac76ec22f5e0d4faa730ba7d27f29fbce1fbd9b2a64ebf936ee699436"
+    }
+  }
+}

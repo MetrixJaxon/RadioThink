@@ -1,0 +1,100 @@
+{"qid": "T3A_1", "raw": "{\"sym_rate\": 0.2031, \"snr_db\": 4.66, \"rolloff\": 0.0, \"cfo_fine\": -0.00028}"}
+{"qid": "T3A_2", "raw": "{\"sym_rate\": 0.365, \"snr_db\": 1.87, \"rolloff\": 0.15, \"cfo_fine\": -0.00008}"}
+{"qid": "T3A_3", "raw": "{\"sym_rate\": 0.3896, \"snr_db\": 2.37, \"rolloff\": 0.2461, \"cfo_fine\": -0.00488}"}
+{"qid": "T3A_4", "raw": "{\"sym_rate\": 0.2744, \"snr_db\": 4.23, \"rolloff\": 0.0, \"cfo_fine\": 0.00155}"}
+{"qid": "T3A_6", "raw": "{\"sym_rate\": 0.1523, \"snr_db\": 4.74, \"rolloff\": 0.0, \"cfo_fine\": -0.00087}"}
+{"qid": "T3A_21", "raw": "{\"sym_rate\": 0.2666, \"snr_db\": 5.55, \"rolloff\": 0.0, \"cfo_fine\": 0.00224}"}
+{"qid": "T3A_43", "raw": "{\"sym_rate\": 0.1182, \"snr_db\": 6.74, \"rolloff\": 0.0, \"cfo_fine\": -0.00057}"}
+{"qid": "T3A_51", "raw": "{\"sym_rate\": 0.0469, \"snr_db\": 7.93, \"rolloff\": 0.0, \"cfo_fine\": 0.001}"}
+{"qid": "T3A_56", "raw": "{\"sym_rate\": 0.084, \"snr_db\": 9.08, \"rolloff\": 0.15, \"cfo_fine\": -0.00071}"}
+{"qid": "T3A_62", "raw": "{\"sym_rate\": 0.1787, \"snr_db\": 8.6, \"rolloff\": 0.0, \"cfo_fine\": -0.00155}"}
+{"qid": "T3A_70", "raw": "{\"sym_rate\": 0.0303, \"snr_db\": 7.53, \"rolloff\": 0.0, \"cfo_fine\": 0.00045}"}
+{"qid": "T3A_82", "raw": "{\"sym_rate\": 0.25, \"snr_db\": 7.8, \"rolloff\": 0.1, \"cfo_fine\": -0.005}"}
+{"qid": "T3A_98", "raw": "{\"sym_rate\": 0.245, \"snr_db\": 9.86, \"rolloff\": 0.15, \"cfo_fine\": -0.001}"}
+{"qid": "T3A_109", "raw": "{\"sym_rate\": 0.0703, \"snr_db\": 11.56, \"rolloff\": 0.1, \"cfo_fine\": -0.00292}"}
+{"qid": "T3A_111", "raw": "{\"sym_rate\": 0.041, \"snr_db\": 10.6, \"rolloff\": 0.1, \"cfo_fine\": 0.0}"}
+{"qid": "T3A_116", "raw": "{\"sym_rate\": 0.2393, \"snr_db\": 12.47, \"rolloff\": 0.15, \"cfo_fine\": -0.0003}"}
+{"qid": "T3A_122", "raw": "{\"sym_rate\": 0.23, \"snr_db\": 8.9, \"rolloff\": 0.15, \"cfo_fine\": -0.001}"}
+{"qid": "T3A_135", "raw": "{\"sym_rate\": 0.0312, \"snr_db\": 10.9, \"rolloff\": 0.0, \"cfo_fine\": 0.0}"}
+{"qid": "T3A_137", "raw": "{\"sym_rate\": 0.0488, \"snr_db\": 13.32, \"rolloff\": 0.0, \"cfo_fine\": 0.00283}"}
+{"qid": "T3A_142", "raw": "{\"sym_rate\": 0.0439, \"snr_db\": 12.04, \"rolloff\": 0.15, \"cfo_fine\": -0.00264}"}
+{"qid": "T3A_143", "raw": "{\"sym_rate\": 0.0625, \"snr_db\": 11.54, \"rolloff\": 0.0, \"cfo_fine\": -0.00112}"}
+{"qid": "T3A_145", "raw": "{\"sym_rate\": 0.1113, \"snr_db\": 11.58, \"rolloff\": 0.1, \"cfo_fine\": -0.005}"}
+{"qid": "T3A_146", "raw": "{\"sym_rate\": 0.196, \"snr_db\": 9.6, \"rolloff\": 0.1, \"cfo_fine\": 0.002}"}
+{"qid": "T3A_147", "raw": "{\"sym_rate\": 0.1123, \"snr_db\": 9.92, \"rolloff\": 0.2, \"cfo_fine\": -0.00234}"}
+{"qid": "T3A_160", "raw": "{\"sym_rate\": 0.2002, \"snr_db\": 13.43, \"rolloff\": 0.0, \"cfo_fine\": -0.00382}"}
+{"qid": "T3A_174", "raw": "{\"sym_rate\": 0.0625, \"snr_db\": 14.35, \"rolloff\": 0.15, \"cfo_fine\": 0.00133}"}
+{"qid": "T3A_179", "raw": "{\"sym_rate\": 0.125, \"snr_db\": 12.0, \"rolloff\": 0.2, \"cfo_fine\": 0.002}"}
+{"qid": "T3A_193", "raw": "{\"sym_rate\": 0.2285, \"snr_db\": 16.28, \"rolloff\": 0.15, \"cfo_fine\": 0.00219}"}
+{"qid": "T3A_198", "raw": "{\"sym_rate\": 0.083, \"snr_db\": 16.1, \"rolloff\": 0.1, \"cfo_fine\": 0.002}"}
+{"qid": "T3A_208", "raw": "{\"sym_rate\": 0.1904, \"snr_db\": 16.83, \"rolloff\": 0.1, \"cfo_fine\": -0.00057}"}
+{"qid": "T3A_213", "raw": "{\"sym_rate\": 0.0625, \"snr_db\": 18.03, \"rolloff\": 0.15, \"cfo_fine\": 0.00182}"}
+{"qid": "T3A_216", "raw": "{\"sym_rate\": 0.1768, \"snr_db\": 13.94, \"rolloff\": 0.2, \"cfo_fine\": -0.005}"}
+{"qid": "T3A_228", "raw": "{\"sym_rate\": 0.123, \"snr_db\": 15.32, \"rolloff\": 0.15, \"cfo_fine\": -0.005}"}
+{"qid": "T3A_236", "raw": "{\"sym_rate\": 0.2002, \"snr_db\": 17.74, \"rolloff\": 0.0, \"cfo_fine\": 0.00072}"}
+{"qid": "T3A_246", "raw": "{\"sym_rate\": 0.125, \"snr_db\": 17.9, \"rolloff\": 0.1, \"cfo_fine\": -0.0028}"}
+{"qid": "T3A_247", "raw": "{\"sym_rate\": 0.0625, \"snr_db\": 17.67, \"rolloff\": 0.15, \"cfo_fine\": -0.0024}"}
+{"qid": "T3A_251", "raw": "{\"sym_rate\": 0.0449, \"snr_db\": 15.38, \"rolloff\": 0.15, \"cfo_fine\": 0.0025}"}
+{"qid": "T3A_274", "raw": "{\"sym_rate\": 0.0352, \"snr_db\": 18.86, \"rolloff\": 0.1, \"cfo_fine\": -0.00182}"}
+{"qid": "T3A_286", "raw": "{\"sym_rate\": 0.0498, \"snr_db\": 19.7, \"rolloff\": 0.15, \"cfo_fine\": -0.00055}"}
+{"qid": "T3A_291", "raw": "{\"sym_rate\": 0.1084, \"snr_db\": 17.57, \"rolloff\": 0.2383, \"cfo_fine\": -0.00263}"}
+{"qid": "T3A_307", "raw": "{\"sym_rate\": 0.0781, \"snr_db\": 19.66, \"rolloff\": 0.1484, \"cfo_fine\": -0.00431}"}
+{"qid": "T3A_313", "raw": "{\"sym_rate\": 0.0723, \"snr_db\": 21.5, \"rolloff\": 0.1, \"cfo_fine\": 0.0032}"}
+{"qid": "T3A_314", "raw": "{\"sym_rate\": 0.0264, \"snr_db\": 20.75, \"rolloff\": 0.1, \"cfo_fine\": -0.002}"}
+{"qid": "T3A_318", "raw": "{\"sym_rate\": 0.0479, \"snr_db\": 22.53, \"rolloff\": 0.1, \"cfo_fine\": -0.0024}"}
+{"qid": "T3A_324", "raw": "{\"sym_rate\": 0.0596, \"snr_db\": 24.68, \"rolloff\": 0.1, \"cfo_fine\": -0.00056}"}
+{"qid": "T3A_325", "raw": "{\"sym_rate\": 0.0576, \"snr_db\": 25.12, \"rolloff\": 0.15, \"cfo_fine\": -0.005}"}
+{"qid": "T3A_328", "raw": "{\"sym_rate\": 0.0537, \"snr_db\": 25.19, \"rolloff\": 0.1, \"cfo_fine\": -0.00039}"}
+{"qid": "T3A_332", "raw": "{\"sym_rate\": 0.0996, \"snr_db\": 26.08, \"rolloff\": 0.125, \"cfo_fine\": -0.00281}"}
+{"qid": "T3A_337", "raw": "{\"sym_rate\": 0.0557, \"snr_db\": 24.16, \"rolloff\": 0.0, \"cfo_fine\": -0.00058}"}
+{"qid": "T3A_350", "raw": "{\"sym_rate\": 0.0488, \"snr_db\": 24.21, \"rolloff\": 0.0, \"cfo_fine\": -0.00054}"}
+{"qid": "T3B_14", "raw": "{\"fc_norm\": -0.12628, \"bw_norm\": 0.1055}"}
+{"qid": "T3B_17", "raw": "{\"fc_norm\": 0.173, \"bw_norm\": 0.059}"}
+{"qid": "T3B_21", "raw": "{\"fc_norm\": 0.14226, \"bw_norm\": 0.0977}"}
+{"qid": "T3B_26", "raw": "{\"fc_norm\": -0.17473, \"bw_norm\": 0.1133}"}
+{"qid": "T3B_36", "raw": "{\"fc_norm\": -0.17816, \"bw_norm\": 0.1094}"}
+{"qid": "T3B_37", "raw": "{\"fc_norm\": 0.126, \"bw_norm\": 0.141}"}
+{"qid": "T3B_45", "raw": "{\"fc_norm\": -0.1127, \"bw_norm\": 0.0898}"}
+{"qid": "T3B_46", "raw": "{\"fc_norm\": 0.17413, \"bw_norm\": 0.2109}"}
+{"qid": "T3B_50", "raw": "{\"fc_norm\": 0.10644, \"bw_norm\": 0.2266}"}
+{"qid": "T3B_53", "raw": "{\"fc_norm\": 0.1416, \"bw_norm\": 0.0898}"}
+{"qid": "T3B_65", "raw": "{\"fc_norm\": 0.13589, \"bw_norm\": 0.1875}"}
+{"qid": "T3B_81", "raw": "{\"fc_norm\": 0.09518, \"bw_norm\": 0.1328}"}
+{"qid": "T3B_84", "raw": "{\"fc_norm\": -0.09566, \"bw_norm\": 0.2953}"}
+{"qid": "T3B_112", "raw": "{\"fc_norm\": 0.173, \"bw_norm\": 0.211}"}
+{"qid": "T3B_113", "raw": "{\"fc_norm\": 0.14188, \"bw_norm\": 0.1094}"}
+{"qid": "T3B_114", "raw": "{\"fc_norm\": -0.18555, \"bw_norm\": 0.1719}"}
+{"qid": "T3B_116", "raw": "{\"fc_norm\": 0.06479, \"bw_norm\": 0.1758}"}
+{"qid": "T3B_120", "raw": "{\"fc_norm\": 0.08842, \"bw_norm\": 0.0625}"}
+{"qid": "T3B_131", "raw": "{\"fc_norm\": -0.152, \"bw_norm\": 0.082}"}
+{"qid": "T3B_141", "raw": "{\"fc_norm\": -0.07621, \"bw_norm\": 0.1055}"}
+{"qid": "T3B_144", "raw": "{\"fc_norm\": 0.163, \"bw_norm\": 0.086}"}
+{"qid": "T3B_147", "raw": "{\"fc_norm\": 0.14586, \"bw_norm\": 0.2305}"}
+{"qid": "T3B_149", "raw": "{\"fc_norm\": 0.196, \"bw_norm\": 0.188}"}
+{"qid": "T3B_156", "raw": "{\"fc_norm\": -0.06363, \"bw_norm\": 0.0664}"}
+{"qid": "T3B_157", "raw": "{\"fc_norm\": -0.07925, \"bw_norm\": 0.1133}"}
+{"qid": "T3B_161", "raw": "{\"fc_norm\": -0.11475, \"bw_norm\": 0.1016}"}
+{"qid": "T3B_187", "raw": "{\"fc_norm\": -0.1062, \"bw_norm\": 0.0625}"}
+{"qid": "T3B_189", "raw": "{\"fc_norm\": -0.12793, \"bw_norm\": 0.2188}"}
+{"qid": "T3B_192", "raw": "{\"fc_norm\": -0.13593, \"bw_norm\": 0.2031}"}
+{"qid": "T3B_196", "raw": "{\"fc_norm\": -0.125, \"bw_norm\": 0.141}"}
+{"qid": "T3B_207", "raw": "{\"fc_norm\": 0.07188, \"bw_norm\": 0.0586}"}
+{"qid": "T3B_225", "raw": "{\"fc_norm\": -0.11734, \"bw_norm\": 0.2109}"}
+{"qid": "T3B_232", "raw": "{\"fc_norm\": -0.17647, \"bw_norm\": 0.1328}"}
+{"qid": "T3B_233", "raw": "{\"fc_norm\": 0.10226, \"bw_norm\": 0.1992}"}
+{"qid": "T3B_234", "raw": "{\"fc_norm\": 0.06543, \"bw_norm\": 0.0977}"}
+{"qid": "T3B_236", "raw": "{\"fc_norm\": 0.136, \"bw_norm\": 0.149}"}
+{"qid": "T3B_248", "raw": "{\"fc_norm\": 0.118, \"bw_norm\": 0.109}"}
+{"qid": "T3B_249", "raw": "{\"fc_norm\": 0.06969, \"bw_norm\": 0.1133}"}
+{"qid": "T3B_255", "raw": "{\"fc_norm\": -0.1875, \"bw_norm\": 0.1133}"}
+{"qid": "T3B_274", "raw": "{\"fc_norm\": 0.08614, \"bw_norm\": 0.1172}"}
+{"qid": "T3B_276", "raw": "{\"fc_norm\": 0.17568, \"bw_norm\": 0.0742}"}
+{"qid": "T3B_289", "raw": "{\"fc_norm\": 0.0668, \"bw_norm\": 0.0898}"}
+{"qid": "T3B_290", "raw": "{\"fc_norm\": -0.0712, \"bw_norm\": 0.1758}"}
+{"qid": "T3B_292", "raw": "{\"fc_norm\": 0.06229, \"bw_norm\": 0.1211}"}
+{"qid": "T3B_301", "raw": "{\"fc_norm\": -0.17383, \"bw_norm\": 0.1719}"}
+{"qid": "T3B_302", "raw": "{\"fc_norm\": -0.15144, \"bw_norm\": 0.1836}"}
+{"qid": "T3B_317", "raw": "{\"fc_norm\": 0.18336, \"bw_norm\": 0.0781}"}
+{"qid": "T3B_345", "raw": "{\"fc_norm\": -0.11914, \"bw_norm\": 0.2109}"}
+{"qid": "T3B_355", "raw": "{\"fc_norm\": -0.07377, \"bw_norm\": 0.1133}"}
+{"qid": "T3B_357", "raw": "{\"fc_norm\": 0.155, \"bw_norm\": 0.094}"}

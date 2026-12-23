@@ -1,0 +1,54 @@
+{
+  "id": "eye1patch/merlin",
+  "revision": "6e4e02bef1793bef80705e1bd25bcb27a2594de5",
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 1519,
+      "git": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "lfs": null
+    },
+    {
+      "name": "README.md",
+      "size": 4237,
+      "git": "ea35fb912e6d47de77442df2a1921d3806464f6f",
+      "lfs": null
+    },
+    {
+      "name": "added_tokens.json",
+      "size": 771,
+      "git": "d835fb67547cd04419bbae937e34183773729115",
+      "lfs": null
+    },
+    {
+      "name": "chat_template.jinja",
+      "size": 4040,
+      "git": "a18870ad4ba26ac6c43758fc506c1bb6ff206bb4",
+      "lfs": null
+    },
+    {
+      "name": "merges.txt",
+      "size": 1671853,
+      "git": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+      "lfs": null
+    },
+    {
+      "name": "pytorch_model.bin",
+      "size": 8438329468,
+      "git": "24ba9c972e4fd782f0986aebd230d20d31982ade",
+      "lfs": "7c589da54c1fed1c1128ed887af09e98c9e5aad68ef200116761b459497d52c2"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 5689,
+      "git": "9cc42a12c1f07d2ada6125bfd477929bc623d150",
+      "lfs": null
+    },
+    {
+      "name": "vocab.json",
+      "size": 3383407,
+      "git": "6bce3a0a3866c4791a74d83d78f6824c3af64ec3",
+      "lfs": null
+    }
+  ]
+}
