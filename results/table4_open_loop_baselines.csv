@@ -1,0 +1,7 @@
+method,public_lock_pct,public_unseen_nl_pct,public_family_pct,public_param_err,public_rho64,public_rho1024,stress_lock_pct,stress_rho64,b210_lock_pct,b210_family_pct,b210_param_err,b210_rho64,b210_rho1024
+Classical_Dominant_DSP,0.08,0.0,28.17,1.2121,0.4017,0.1,15.75,0.3178,10.3,29.0,1.1561,0.349,0.0848
+Unconditioned_ExtraTrees,48.25,53.17,14.0,1.2019,0.5167,0.1177,29.33,0.4188,35.8,5.4,1.2675,0.4149,0.0918
+Conditioned_ExtraTrees,48.92,53.67,13.92,1.1576,0.5215,0.1182,30.08,0.4219,37.5,5.4,1.2773,0.414,0.0914
+Conditioned_FiLM_MCLDNN,63.0,55.5,28.08,0.845,0.55,0.1164,36.08,0.4291,44.5,22.2,1.0864,0.4272,0.1
+Conditioned_Signal_Transformer,55.33,52.5,34.08,0.7115,0.5354,0.1162,32.5,0.4213,39.9,25.9,0.9834,0.4247,0.0985
+RadioThink_4B_GRPO,83.42,82.17,71.92,0.4035,0.7634,0.4314,56.92,0.5506,70.1,53.6,0.7607,0.6231,0.2958

@@ -1,0 +1,6 @@
+method,probes,lock_pct,rho64,rho1024,locked_linear_n,locked_all_n,locked_evm_pct,locked_ser_pct,all_ser_pct
+Conditioned FiLM-MCLDNN,0.0,36.67,0.4378,0.0932,88,110,55.08,30.08,53.24
+RadioThink-4B (Open-Loop),0.0,37.0,0.4341,0.0935,84,111,41.76,24.36,50.11
+3-Step SFT Behavioral Cloning,1.98,50.67,0.6107,0.2492,120,152,29.58,18.49,41.94
+RadioThink-4B (GRPO),1.99,55.67,0.6374,0.2768,135,167,30.0,17.89,39.9
+Exhaustive 4-Subband,4.0,58.67,0.6413,0.2663,142,176,34.8,22.19,39.42

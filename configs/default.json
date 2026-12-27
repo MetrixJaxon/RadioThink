@@ -1,0 +1,46 @@
+{
+  "subband_centers_cyc_per_sample": [-0.320, -0.110, 0.110, 0.320],
+  "window_length": 1024,
+  "channelizer_taps": 257,
+  "channelizer_kaiser_beta": 8.6,
+  "recovery_taps": 193,
+  "recovery_kaiser_beta": 8.5,
+  "lora": {
+    "qwen_rank": 24,
+    "qwen_alpha": 36.0,
+    "qwen_dropout": 0.02,
+    "compact_lm_head_rank": 16,
+    "compact_lm_head_alpha": 32.0,
+    "compact_lm_head_dropout": 0.04
+  },
+  "sft": {
+    "total_steps": 1600,
+    "stage1_frozen_trunk_steps": 400,
+    "stage2_joint_lora_steps": 1200,
+    "global_batch_size": 64,
+    "lora_base_lr_at_d1024": 5.2e-5,
+    "readout_head_lr": 4.5e-4,
+    "spectral_cyclic_proj_lr": 3.4e-4,
+    "temporal_proj_lr": 1.5e-4,
+    "ext_token_lr": 2.0e-4
+  },
+  "grpo": {
+    "steps": 900,
+    "batch_size": 256,
+    "rollout_group_size": 16,
+    "rollout_temperature": 1.15,
+    "lr": 3.0e-4,
+    "probing_horizon_kmax": 3,
+    "utility_weights_lock_rho1024_rho64_err": [1.20, 0.95, 0.55, 0.25],
+    "probe_cost_penalty_lambda": 0.068,
+    "kl_beta": 0.015,
+    "entropy_eta": 0.010
+  },
+  "dev_calibrated_controllers": {
+    "target_dev_probes_per_scene": 1.21,
+    "topk_sequential_gap_tau": 0.30,
+    "verif_cascade_deferral_quantile_q0": 0.75,
+    "verif_cascade_accept_tau": 0.71,
+    "sft_bc_accept_logit_offset": 0.00
+  }
+}

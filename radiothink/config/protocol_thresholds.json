@@ -1,0 +1,33 @@
+{
+  "nominal_subband_centers_cyc_per_sample": [
+    -0.32,
+    -0.11,
+    0.11,
+    0.32
+  ],
+  "kaiser_channelizer_taps": 257,
+  "kaiser_channelizer_beta": 8.6,
+  "kaiser_recovery_taps": 193,
+  "kaiser_recovery_beta": 8.5,
+  "widely_linear_image_power_ratio_trigger": 2.5,
+  "widely_linear_coherence_bounds": [
+    0.08,
+    0.88
+  ],
+  "fine_cfo_residual_bound_cyc_per_sample": 0.0022,
+  "grpo_horizon_k_max": 3,
+  "grpo_probe_cost_lambda": 0.068,
+  "grpo_reward_weights": {
+    "lock": 1.2,
+    "rho1024": 0.95,
+    "rho64": 0.55,
+    "param_err_clip2": -0.25
+  },
+  "dev_calibrated_thresholds": {
+    "grpo_dev_mean_probes": 1.21,
+    "topk_sequential_gap_tau": 0.3,
+    "verif_cascade_initial_deferral_q0": 0.75,
+    "verif_cascade_accept_tau": 0.71,
+    "sft_3step_bc_accept_bias": 0.0
+  }
+}
